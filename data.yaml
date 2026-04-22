@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Crack-Labels']
+
+roboflow:
+  workspace: spacexcrackdetection-4necl
+  project: spacex-crack-detection
+  version: 4
+  license: Private
+  url: https://app.roboflow.com/spacexcrackdetection-4necl/spacex-crack-detection/4
